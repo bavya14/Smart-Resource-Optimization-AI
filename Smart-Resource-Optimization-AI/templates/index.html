@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Resource Optimization Using AI</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<header>
+    <div class="logo">☁️ CloudAI</div>
+    <div class="header-text">
+        <h1>Smart Resource Optimization</h1>
+        <p>AI-Based Cloud Resource Management System</p>
+    </div>
+</header>
+
+<main>
+    <section class="dashboard">
+        <div class="card input-card">
+            <h2>Cloud Resource Monitor</h2>
+            <p class="subtitle">Enter the current cloud resource usage.</p>
+
+            <div class="input-group">
+                <label for="cpu">CPU Usage (%)</label>
+                <input type="number" id="cpu" min="0" max="100" placeholder="Example: 75">
+            </div>
+
+            <div class="input-group">
+                <label for="memory">Memory Usage (%)</label>
+                <input type="number" id="memory" min="0" max="100" placeholder="Example: 65">
+            </div>
+
+            <div class="input-group">
+                <label for="network">Network Usage (%)</label>
+                <input type="number" id="network" min="0" max="100" placeholder="Example: 60">
+            </div>
+
+            <div class="input-group">
+                <label for="vm_count">Number of Virtual Machines</label>
+                <input type="number" id="vm_count" min="1" placeholder="Example: 5">
+            </div>
+
+            <button onclick="analyzeResources()">Analyze Using AI</button>
+        </div>
+
+        <div class="card result-card">
+            <h2>AI Optimization Result</h2>
+            <div id="result">
+                <div class="waiting">
+                    <div class="robot">🤖</div>
+                    <p>Enter cloud resource values and let the AI analyze the system.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="info-section">
+        <div class="info-card">
+            <h3>⬆️ Scale Up</h3>
+            <p>Recommended when cloud resource utilization is high and additional computing resources are required.</p>
+        </div>
+        <div class="info-card">
+            <h3>➖ Maintain</h3>
+            <p>Recommended when cloud resources are operating within an optimal range.</p>
+        </div>
+        <div class="info-card">
+            <h3>⬇️ Scale Down</h3>
+            <p>Recommended when resource usage is low and unnecessary resources can be reduced.</p>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>Smart Resource Optimization in Cloud Environments Using Artificial Intelligence</p>
+    <p>College Mini Project | Version 1</p>
+</footer>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

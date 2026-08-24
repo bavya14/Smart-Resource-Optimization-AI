@@ -1,0 +1,26 @@
+cpu_usage,memory_usage,network_usage,vm_count,recommendation
+15,20,10,2,Scale Down
+20,25,15,2,Scale Down
+25,30,20,3,Scale Down
+30,28,25,2,Scale Down
+18,22,12,1,Scale Down
+35,40,30,3,Maintain
+40,45,35,3,Maintain
+45,50,40,4,Maintain
+50,55,45,4,Maintain
+55,60,50,5,Maintain
+60,58,55,4,Maintain
+65,62,60,5,Maintain
+70,68,65,6,Maintain
+72,70,68,5,Maintain
+75,72,70,6,Maintain
+78,75,72,6,Scale Up
+80,78,75,5,Scale Up
+82,80,78,6,Scale Up
+85,82,80,7,Scale Up
+88,85,82,7,Scale Up
+90,88,85,8,Scale Up
+92,90,88,8,Scale Up
+95,92,90,9,Scale Up
+87,90,85,7,Scale Up
+79,82,78,6,Scale Up
